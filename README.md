@@ -11,3 +11,6 @@ Each folder in `problems/` is one real-world security problem and contains:
 - what I learned and what a senior engineer would do to prevent it across a whole codebase
 
 I'm building this to learn in public and to document my progress.
+# OWASP List 
+ # A01:2025 - Broken Access Control
+ "Authentication tells me who you are. Authorization decides what you can touch. Most breaches happen when the second one is missing."
