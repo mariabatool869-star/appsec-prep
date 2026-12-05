@@ -10,7 +10,26 @@ Each folder in `problems/` is one real-world security problem and contains:
 - the fix
 - what I learned and what a senior engineer would do to prevent it across a whole codebase
 
-I'm building this to learn in public and to document my progress.
 # OWASP List 
- # A01:2025 - Broken Access Control
- "Authentication tells me who you are. Authorization decides what you can touch. Most breaches happen when the second one is missing."
+ # AppSec Cheat Sheet
+
+## A01 Broken Access Control
+- Remember: Logged in does not mean allowed
+- Picture: hotel key card that opens room 2
+- Case: First American (2019), change a number in the link
+- Bug: server checks login but not ownership
+- Fix: check owner on the server, return 404 for missing and not yours
+- Proof: test where user A requests user B's data and is refused
+
+## A02 Security Misconfiguration
+- Remember: Secure code can still be unsafe if the setup is wrong
+- Picture: strong lock, key under the doormat
+- Case: Uber (2016), keys found in a repository
+- Bugs: secrets in code, default login, verbose errors
+- Fix: secrets in environment, no defaults, generic errors with details in logs
+- Proof: grep finds no secrets, default login refused, errors leak nothing
+
+## My routine for any problem
+1. What rule was missing?
+2. Where must it live?
+3. How do I prove it works?
