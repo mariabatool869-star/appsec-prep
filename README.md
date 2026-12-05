@@ -1,2 +1,13 @@
 # appsec-prep
 Hands-on AppSec practice mapped to the OWASP Top 10:2025, with vulnerable code, fixes, and write-ups.
+# AppSec Prep
+
+Hands-on practice in application security, mapped to the OWASP Top 10:2025.
+
+Each folder in `problems/` is one real-world security problem and contains:
+- the vulnerable code or scenario
+- how it can be exploited (safely, on my own test data)
+- the fix
+- what I learned and what a senior engineer would do to prevent it across a whole codebase
+
+I'm building this to learn in public and to document my progress.
